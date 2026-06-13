@@ -2,12 +2,12 @@
 //
 // To use it, define your flagfile flag
 //
-//	flagfile = flag.String("flagfile", "/etc/foo.conf", "Path of configuration file")
+//	config = flag.String("config", "/etc/foo.conf", "Path of configuration file")
 //
 // Then parse the flags and then the contents of the flagfile:
 //
 //	flag.Parse()
-//	flagfile.Parse(*flagfile)
+//	flagfile.Parse(*config)
 package flagfile
 
 import (

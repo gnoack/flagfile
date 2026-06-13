@@ -8,14 +8,14 @@
 To use it, define your flagfile flag:
 
 ```
-flagfile = flag.String("flagfile", "/etc/foo.conf", "Configuration file path")
+flagfile = flag.String("config", "/etc/foo.conf", "Configuration file path")
 ```
 
 Right after parsing the flags, parse the contents of the flagfile:
 
 ```
 flag.Parse()
-flagfile.Parse(*flagfile)
+flagfile.Parse(*config)
 ```
 
 ## Flagfile syntax
